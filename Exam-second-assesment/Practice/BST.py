@@ -48,6 +48,14 @@ class BST:
                 self.postorder(rt.right)
                 print(rt.data,end=" ")
                 
+        def Find_min(self,rt):
+                if rt is None:
+                        return None
+                curr=rt
+                while curr.left is not None:
+                        curr=curr.left
+                return curr.data
+                
 bst=BST()
 bst.Insert(Node(10))
 bst.Insert(Node(9))
@@ -63,4 +71,8 @@ bst.preorder(bst.root)
 
 print("\nPostorder BST:")
 bst.postorder(bst.root)
+
+
+print("\nSmallest Number:")
+print(bst.Find_min(bst.root))
                 
