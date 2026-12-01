@@ -55,6 +55,15 @@ class BST:
                 while curr.left is not None:
                         curr=curr.left
                 return curr.data
+        
+        def Find_Max(self,rt):
+                if rt is None:
+                        return None
+                
+                curr=rt
+                while curr.right is not None:
+                        curr=curr.right
+                return curr.data
                 
 bst=BST()
 bst.Insert(Node(10))
@@ -75,4 +84,7 @@ bst.postorder(bst.root)
 
 print("\nSmallest Number:")
 print(bst.Find_min(bst.root))
+
+print("\nLargest Number :")
+print(bst.Find_Max(bst.root))
                 
